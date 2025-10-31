@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickNote - Secure Temporary Note Sharing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">📝</span>
+                <span class="logo-text">QuickNote</span>
+            </a>
+            <nav class="main-nav">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <div class="container">
+        <section class="hero-section">
+            <h1>Ephemeral Notes, Secure Sharing</h1>
+            <p class="subtitle">Create one-time notes that self-destruct after being viewed, ensuring information security</p>
+            <div class="hero-cta">
+                <button id="createBtn" class="primary-btn" onclick="document.getElementById('noteForm').scrollIntoView({behavior: 'smooth'})">Get Started</button>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section id="how-it-works" class="how-it-works">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps-container">
+                <div class="step-item">
+                    <div class="step-icon">1️⃣</div>
+                    <h3>Enter Content</h3>
+                    <p>Type your note content in the text box below</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-icon">2️⃣</div>
+                    <h3>Create Note</h3>
+                    <p>Click the create button to generate a unique sharing link</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-icon">3️⃣</div>
+                    <h3>Share Link</h3>
+                    <p>Copy the link and send it to the person you want to share with</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-icon">4️⃣</div>
+                    <h3>Auto Destruct</h3>
+                    <p>The note will automatically and securely self-destruct after viewing</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Create Note Form -->
+        <section id="noteForm" class="note-form-section">
+            <h2 class="section-title">Create Your Temporary Note</h2>
+            
+            <div class="form-group">
+                <textarea id="noteContent" placeholder="Enter your note content here..." maxlength="5000"></textarea>
+                <p class="warning">⚠️ Note will be destroyed after being viewed once. Please save important information.</p>
+            </div>
+            
+            <button id="createBtn" class="primary-btn" onclick="createNote()">Create Note</button>
+            
+            <div id="result" class="result-box hidden">
+                <div class="result-header">
+                    <h3>📤 Note Created Successfully!</h3>
+                    <p>Share this link (viewable once only):</p>
+                </div>
+                <div class="link-container">
+                    <a id="noteLink" href="" class="note-link" target="_blank"></a>
+                </div>
+                <div class="result-actions">
+                    <button id="copyBtn" class="secondary-btn" onclick="copyToClipboard()">Copy Link</button>
+                    <button id="newNoteBtn" class="secondary-btn" onclick="createNewNote()">Create New Note</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section id="features" class="features-section">
+            <h2 class="section-title">Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Highly Secure</h3>
+                    <p>Note content is only stored locally in the browser and destroyed immediately after viewing, protecting your privacy</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⏱️</div>
+                    <h3>Auto Expiration</h3>
+                    <p>Notes expire after 24 hours, even if not viewed</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔗</div>
+                    <h3>Unique Links</h3>
+                    <p>Each note generates a unique random link that's difficult to guess or access</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Responsive Design</h3>
+                    <p>Great experience on any device, whether computer, tablet, or smartphone</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">📝</span>
+                <span class="logo-text">QuickNote</span>
+            </div>
+            <p class="footer-text">Secure temporary note sharing tool</p>
+            <div class="footer-copyright">
+                &copy; 2023 QuickNote. Protecting your privacy is our top priority.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

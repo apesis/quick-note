@@ -1,0 +1,580 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 0;
+    color: #333;
+}
+
+/* 页眉样式 */
+.site-header {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #2d3748;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.logo-icon {
+    font-size: 1.8rem;
+    margin-right: 10px;
+}
+
+.main-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link {
+    color: #4a5568;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #edf2f7;
+    color: #4299e1;
+}
+
+/* 主容器 */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* 英雄区域 */
+.hero-section {
+    text-align: center;
+    margin-bottom: 60px;
+    background: white;
+    padding: 60px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hero-section h1 {
+    color: #2d3748;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-section .subtitle {
+    color: #718096;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-cta {
+    display: flex;
+    justify-content: center;
+}
+
+.hero-cta .primary-btn {
+    width: auto;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+}
+
+/* 使用方法部分 */
+.how-it-works {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 60px;
+}
+
+.section-title {
+    text-align: center;
+    color: #2d3748;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #4299e1;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.steps-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.step-item {
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    background: #f7fafc;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.step-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.step-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.step-item h3 {
+    color: #2d3748;
+    margin-bottom: 10px;
+}
+
+.step-item p {
+    color: #718096;
+}
+
+/* 创建笔记表单 */
+.note-form-section {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 60px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+textarea {
+    width: 100%;
+    height: 250px;
+    padding: 20px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: 'Courier New', monospace;
+    resize: vertical;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #4299e1;
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.1);
+}
+
+.primary-btn {
+    width: 100%;
+    background: #4299e1;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.primary-btn:hover {
+    background: #3182ce;
+}
+
+.primary-btn:active {
+    transform: scale(0.98);
+}
+
+/* 结果框 */
+.result-box {
+    margin-top: 30px;
+    padding: 25px;
+    background: #f7fafc;
+    border-radius: 8px;
+    border-left: 4px solid #48bb78;
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.result-header h3 {
+    color: #2d3748;
+    margin-bottom: 10px;
+}
+
+.result-header p {
+    color: #718096;
+    margin-bottom: 15px;
+}
+
+.link-container {
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    margin: 15px 0;
+    border: 1px solid #e2e8f0;
+    position: relative;
+}
+
+.note-link {
+    color: #4299e1;
+    word-break: break-all;
+    text-decoration: none;
+    display: block;
+    padding: 5px 0;
+}
+
+.note-link:hover {
+    text-decoration: underline;
+}
+
+.result-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.secondary-btn {
+    flex: 1;
+    background: #edf2f7;
+    color: #4a5568;
+    border: 1px solid #e2e8f0;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.secondary-btn:hover {
+    background: #e2e8f0;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.warning {
+    color: #e53e3e;
+    font-size: 14px;
+    margin-top: 10px;
+    padding: 10px;
+    background: #fed7d7;
+    border-radius: 6px;
+    border-left: 3px solid #e53e3e;
+}
+
+/* 功能特点部分 */
+.features-section {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 60px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.feature-card {
+    padding: 30px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #f6f8fa 0%, #e9ecef 100%);
+    text-align: center;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-color: #4299e1;
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #4299e1;
+}
+
+.feature-card h3 {
+    color: #2d3748;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.feature-card p {
+    color: #718096;
+}
+
+/* 页脚样式 */
+.site-footer {
+    background: #2d3748;
+    color: white;
+    padding: 40px 0;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.footer-logo {
+    display: inline-flex;
+    align-items: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer-logo .logo-icon {
+    margin-right: 10px;
+    font-size: 2rem;
+}
+
+.footer-text {
+    margin-bottom: 20px;
+    color: #cbd5e0;
+}
+
+.footer-copyright {
+    font-size: 0.9rem;
+    color: #a0aec0;
+}
+
+/* 工具类 */
+.hidden {
+    display: none;
+}
+
+/* 笔记查看页面样式 */
+.view-page {
+    padding: 60px 0;
+    min-height: calc(100vh - 200px);
+}
+
+.view-page-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.view-page-header h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #2d3748;
+}
+
+.view-page-header .subtitle {
+    font-size: 16px;
+    color: #718096;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.note-container {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    min-height: 200px;
+    max-height: 400px;
+    overflow-y: auto;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+    margin-bottom: 30px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #2d3748;
+    word-wrap: break-word;
+}
+
+.note-timer-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 30px;
+    padding: 15px;
+    background-color: #fff5f5;
+    border-radius: 8px;
+    border-left: 4px solid #e53e3e;
+}
+
+.timer-icon {
+    font-size: 20px;
+}
+
+.note-timer {
+    font-weight: 600;
+    color: #e53e3e;
+    font-size: 15px;
+}
+
+.error-container {
+    background: #fff5f5;
+    border-radius: 12px;
+    padding: 40px 30px;
+    text-align: center;
+    border: 1px solid #fed7d7;
+    margin-bottom: 30px;
+}
+
+.error-container .error-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.error-container h3 {
+    color: #e53e3e;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.error-container p {
+    color: #c53030;
+    margin-bottom: 24px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* 加载动画 */
+.loading-spinner {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    border: 3px solid rgba(209, 213, 219, 0.5);
+    border-radius: 50%;
+    border-top-color: #4299e1;
+    animation: spin 0.8s ease-in-out infinite;
+    margin-right: 10px;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* 过渡和动画 */
+.fade-out {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+body.fade-out {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .steps-container,
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .result-actions {
+        flex-direction: column;
+    }
+    
+    .container {
+        padding: 20px 15px;
+    }
+    
+    .hero-section,
+    .how-it-works,
+    .note-form-section,
+    .features-section {
+        padding: 25px 20px;
+        margin-bottom: 30px;
+    }
+    
+    .view-page {
+        padding: 40px 0;
+    }
+    
+    .view-page-header h1 {
+        font-size: 24px;
+    }
+    
+    .note-container {
+        padding: 20px;
+        min-height: 150px;
+        max-height: 300px;
+    }
+    
+    .actions {
+        flex-direction: column;
+    }
+    
+    .actions button,
+    .actions a {
+        width: 100%;
+    }
+}
